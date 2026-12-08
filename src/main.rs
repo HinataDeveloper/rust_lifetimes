@@ -1,8 +1,8 @@
 // main.rs
-// Date: ... ... ... 2026
+// Date: Wed Dec 09 2026
 // Educational and Practice Rust Programming Language Code
 
-// Project: ...
+// Project: Learning Lifetimes in Rust Programming Language
 // Goal: ...
 // Dependency: ...
 

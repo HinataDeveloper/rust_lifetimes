@@ -1,2 +1,3 @@
-# rust_lifetimes
-Learning Lifetimes in Rust Programming Lnagugage
+# Learning Lifetimes in Rust Programming Lnagugage
+
+## You can find all my practices in snapshots folder
