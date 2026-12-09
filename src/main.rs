@@ -37,7 +37,13 @@ fn main() {
 
     {
         message_one = String::from("I am a Rust Developer ...");
+    }
+
+    {
         message_two = String::from("I am C/C++ Developer ...");
+    }
+
+    {
         message_three = String::from("I am a Zig and Python Developer ...");
     }
 
