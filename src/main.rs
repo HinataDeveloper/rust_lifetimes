@@ -34,6 +34,7 @@ fn main() {
     let message_one;
     let message_two;
     let message_three;
+    let result;
 
     {
         message_one = String::from("I am a Rust Developer ...");
@@ -47,11 +48,13 @@ fn main() {
         message_three = String::from("I am a Zig and Python Developer ...");
     }
 
-    let result = which_one_is_longest(
-        message_one.as_str(),
-        message_two.as_str(),
-        message_three.as_str(),
-    );
+    {
+        result = which_one_is_longest(
+            message_one.as_str(),
+            message_two.as_str(),
+            message_three.as_str(),
+        );
+    }
 
     println!("the longest message is: {result}");
 
