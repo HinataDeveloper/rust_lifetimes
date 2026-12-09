@@ -31,9 +31,15 @@ use rust_lifetimes::which_one_is_longest;
 fn main() {
     println!("\n");
 
-    let message_one = String::from("I am a Rust Developer ...");
-    let message_two = String::from("I am C/C++ Developer ...");
-    let message_three = String::from("I am a Zig and Python Developer ...");
+    let message_one;
+    let message_two;
+    let message_three;
+
+    {
+        message_one = String::from("I am a Rust Developer ...");
+        message_two = String::from("I am C/C++ Developer ...");
+        message_three = String::from("I am a Zig and Python Developer ...");
+    }
 
     let result = which_one_is_longest(
         message_one.as_str(),
